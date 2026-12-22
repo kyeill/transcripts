@@ -68,3 +68,11 @@ simply retried 4 hours later, never producing two documents for one service.
   deliberately and watch a run that actually transcribes.
 
 No secrets are needed.
+
+## Open
+
+- **The Nov 15, 2026 transcript is mis-split.** The Invocation runs to 1,361
+  words, opens with song lyrics and swallows most of the first half of the
+  service; the Call to Confession holds the Declaration's words. Not
+  investigated. The likely cause is that week's guide: it lists a "Prayer"
+  before the Call to Worship, and its songs sit differently from most weeks.
