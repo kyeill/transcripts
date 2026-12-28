@@ -5,6 +5,11 @@ services, as a Word document per service in `output/<episode-slug>.docx`. The
 document runs from the start of the service through the sermon and its closing
 prayer; songs are left out rather than shown as garbled sung lyrics.
 
+**Paused since 2026-12-28 (his call):** the workflow is switched off, so nothing runs. That week's service
+("A People of Joy Between the Advents") had failed four times with "no worship guide found". To start again, on GitHub:
+Actions, weekly transcript, Enable workflow. It only ever takes the latest service, so weeks missed while paused have to be
+run by hand with their episode URL.
+
 ## How it works
 
 `main.py` runs these in order:
